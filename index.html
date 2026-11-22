@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/project-preview.css">
+  <script src="js/project-preview.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -40,14 +42,15 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <a class="project-image" href="https://github.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis" target="_blank" rel="noopener noreferrer" aria-label="View Manufacturing Workplace Safety Analysis on GitHub">
-              <img src="https://raw.githubusercontent.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis/main/Dashboard%20Images/Executive%20Overview%20.png" alt="Power BI executive overview dashboard for manufacturing workplace safety performance" loading="lazy">
-              <span class="image-link" aria-hidden="true">↗</span>
-            </a>
+            <button class="project-image" type="button" data-project-image data-project="safety" data-title="Manufacturing Workplace Safety Analysis" aria-label="View Manufacturing Workplace Safety Analysis image in detail">
+              <img src="https://raw.githubusercontent.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis/main/Dashboard%20Images/Executive%20Overview%20.png" alt="Power BI executive overview dashboard for manufacturing workplace safety" loading="lazy">
+              <span class="image-link" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Open detailed image preview</span>
+            </button>
             <div class="project-info">
               <p class="project-type">POWER BI · SAFETY ANALYTICS</p>
-              <h3><a href="https://github.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis" target="_blank" rel="noopener noreferrer">Manufacturing Workplace Safety Analysis</a></h3>
-              <p class="project-description">A decision-support dashboard that turns manufacturing safety records into executive views of incident trends, lost-time events, severity, audit performance, and quarterly KPIs.</p>
+              <h3>Manufacturing Workplace Safety Analysis</h3>
+              <p class="project-description">A decision-support dashboard that turns manufacturing safety records into executive views of incident trends, lost-time events, severity, audit performance, and safety KPIs.</p>
               <div class="project-details">
                 <div>
                   <span>PROJECT FOCUS</span>
@@ -58,18 +61,20 @@
                   <ul class="tags" aria-label="Skills utilized"><li>Power BI</li><li>Excel</li><li>Power Query</li><li>DAX</li><li>Data Modeling</li><li>Dashboard Design</li></ul>
                 </div>
               </div>
+              <a class="repository-link" href="https://github.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis" target="_blank" rel="noopener noreferrer">Explore Repository <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
           <article class="project-card">
-            <a class="project-image" href="https://github.com/samjmaxwell/sql-server-to-powerbi-data-pipeline" target="_blank" rel="noopener noreferrer" aria-label="View SQL Server to Power BI Data Pipeline on GitHub">
+            <button class="project-image" type="button" data-project-image data-project="sql-pipeline" data-title="SQL Server to Power BI Data Pipeline" aria-label="View SQL Server to Power BI Data Pipeline image in detail">
               <img src="assets/sql-server-pipeline-preview.svg" alt="SQL Server data pipeline workflow leading to interactive Power BI reporting" loading="lazy">
-              <span class="image-link" aria-hidden="true">↗</span>
-            </a>
+              <span class="image-link" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Open detailed image preview</span>
+            </button>
             <div class="project-info">
               <p class="project-type">SQL SERVER · ETL · BUSINESS INTELLIGENCE</p>
-              <h3><a href="https://github.com/samjmaxwell/sql-server-to-powerbi-data-pipeline" target="_blank" rel="noopener noreferrer">SQL Server to Power BI Data Pipeline</a></h3>
-              <p class="project-description">An end-to-end BI workflow for a fictional retail company that extracts source data, cleans and transforms it in SQL Server, and models reusable datasets for interactive reporting.</p>
+              <h3>SQL Server to Power BI Data Pipeline</h3>
+              <p class="project-description">An end-to-end BI workflow for a fictional retail company that extracts source data, cleans and transforms it in SQL Server, and models reusable datasets for Power BI reporting.</p>
               <div class="project-details">
                 <div>
                   <span>PROJECT FOCUS</span>
@@ -80,6 +85,7 @@
                   <ul class="tags" aria-label="Skills utilized"><li>SQL Server</li><li>T-SQL</li><li>ETL</li><li>Star Schema</li><li>Power BI</li><li>DAX</li><li>Data Quality</li></ul>
                 </div>
               </div>
+              <a class="repository-link" href="https://github.com/samjmaxwell/sql-server-to-powerbi-data-pipeline" target="_blank" rel="noopener noreferrer">Explore Repository <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -103,5 +109,18 @@
     <a class="wordmark" href="#home" aria-label="Back to top">SJM<span>.</span></a>
     <span>© 2026 Samuel John-Maxwell</span>
   </footer>
+
+  <dialog class="image-preview" aria-label="Project image preview">
+    <div class="preview-toolbar">
+      <p class="preview-title" aria-live="polite"></p>
+      <button class="preview-close" type="button" aria-label="Close image preview">Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="preview-stage">
+      <button class="preview-nav preview-previous" type="button" aria-label="Previous project image">‹</button>
+      <img class="preview-image" alt="">
+      <button class="preview-nav preview-next" type="button" aria-label="Next project image">›</button>
+    </div>
+    <p class="preview-count" aria-live="polite"></p>
+  </dialog>
 </body>
 </html>
